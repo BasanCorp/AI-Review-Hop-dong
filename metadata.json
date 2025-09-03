@@ -1,0 +1,5 @@
+{
+  "name": "Trợ lý AI Rà soát Hợp đồng",
+  "description": "Một ứng dụng web sử dụng AI để phân tích rủi ro trong các hợp đồng pháp lý và thương mại. Người dùng có thể tải lên hợp đồng và nhận một báo cáo chi tiết, trực quan về các điều khoản có vấn đề, cùng với các gợi ý sửa đổi.",
+  "requestFramePermissions": []
+}
